@@ -377,9 +377,9 @@ The gravitational term is particularly important because it provides the physica
 \frac{\partial(\rho E)}{\partial t}
 &+ \nabla\cdot\left[\mathbf{u}(\rho E+p)\right]
 = \nabla\cdot(\boldsymbol{\tau}\cdot\mathbf{u})
-&\quad + \nabla\cdot(k\nabla T)
-&\quad - \nabla\cdot\mathbf{q}_{\mathrm{rad}}
-&\quad + \rho\mathbf{g}\cdot\mathbf{u}
+\quad + \nabla\cdot(k\nabla T)
+\quad - \nabla\cdot\mathbf{q}_{\mathrm{rad}}
+\quad + \rho\mathbf{g}\cdot\mathbf{u}
 + S_E
 \end{aligned}
 ```
