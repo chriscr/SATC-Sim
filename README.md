@@ -360,7 +360,7 @@ This equation represents conservation of mass within the moving air column.
 ```math
 \begin{aligned}
 \frac{\partial(\rho\mathbf{u})}{\partial t}
-&+ \nabla\cdot(\rho\mathbf{u}\otimes\mathbf{u}) 
+&+ \nabla\cdot(\rho\mathbf{u}\otimes\mathbf{u})
 &= -\nabla p
 + \nabla\cdot\boldsymbol{\tau}
 + \rho\mathbf{g}
@@ -375,10 +375,10 @@ The gravitational term is particularly important because it provides the physica
 ```math
 \begin{aligned}
 \frac{\partial(\rho E)}{\partial t}
-&+ \nabla\cdot\left[\mathbf{u}(\rho E+p)\right] 
-&= \nabla\cdot(\boldsymbol{\tau}\cdot\mathbf{u}) 
-&\quad + \nabla\cdot(k\nabla T) 
-&\quad - \nabla\cdot\mathbf{q}_{\mathrm{rad}} 
+&+ \nabla\cdot\left[\mathbf{u}(\rho E+p)\right]
+&= \nabla\cdot(\boldsymbol{\tau}\cdot\mathbf{u})
+&\quad + \nabla\cdot(k\nabla T)
+&\quad - \nabla\cdot\mathbf{q}_{\mathrm{rad}}
 &\quad + \rho\mathbf{g}\cdot\mathbf{u}
 + S_E
 \end{aligned}
