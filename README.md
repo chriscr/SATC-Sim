@@ -7,7 +7,7 @@
 **Development Stage:** Preliminary Concept and Engineering Research
 
 <p align="center">
-  <img src="assets/logos/SATC-logo.jpg" alt="CircuitSim logo" width="300">
+  <img src="assets/logos/SATC-logo.jpg" alt="SolarAir SATC-Sim logo" width="300">
 </p>
 
 ---
@@ -168,11 +168,9 @@ The following equations establish the basic physical relationships governing sol
 
 The available solar thermal power can initially be represented as:
 
-$$
-\large
+```math
 \dot{Q}_{\mathrm{solar}} = G A \eta_{\mathrm{opt}}
-$$
-
+```
 Where:
 
 - \(G\) = incident solar irradiance (W/m²).
@@ -186,14 +184,12 @@ This relationship provides a starting point for evaluating collection surfaces, 
 
 Thermal radiation becomes increasingly important as surface temperatures rise. A simplified net radiative heat-transfer relationship is:
 
-$$
-\large
+```math
 \dot{Q}_{\mathrm{rad}}
 =
 \varepsilon_{\mathrm{eff}} \sigma A
 \left(T_s^4-T_r^4\right)
-$$
-
+```
 Where:
 
 - \(\varepsilon_{\mathrm{eff}}\) = effective emissivity.
@@ -212,13 +208,11 @@ The principal driving mechanism for the chimney airflow is the density differenc
 
 For a simplified uniform-density approximation:
 
-$$
-\large
+```math
 \Delta P_{\mathrm{buoyancy}}
 =
 gH(\rho_a-\rho_h)
-$$
-
+```
 Where:
 
 - \(g\) = gravitational acceleration (m/s²).
@@ -228,14 +222,12 @@ Where:
 
 For a more realistic tower with changing temperature and density along its height:
 
-$$
-\large
+```math
 \Delta P_{\mathrm{buoyancy}}
 =
 g\int_0^H
 \left[\rho_a(z)-\rho_h(z)\right]\,dz
-$$
-
+```
 This is a central relationship for SolarAir™. It establishes that the temperature and density distribution throughout the chimney, rather than the maximum temperature at a single location, determines the available buoyancy pressure.
 
 It also provides a mathematical basis for investigating multiple-stage radiant heating zones.
@@ -244,14 +236,12 @@ It also provides a mathematical basis for investigating multiple-stage radiant h
 
 The rate at which thermal energy is transferred into the moving air can be represented by:
 
-$$
-\large
+```math
 \dot{Q}_{\mathrm{air}}
 =
 \dot{m}c_p
 \left(T_{\mathrm{out}}-T_{\mathrm{in}}\right)
-$$
-
+```
 Where:
 
 - \(\dot{Q}_{\mathrm{air}}\) = thermal power transferred into the air (W).
@@ -268,14 +258,12 @@ Ceramic absorbers, concentric heating surfaces, and thermal reservoirs must ulti
 
 A simplified expression for the electrical output available from a turbine-generator arrangement is:
 
-$$
-\large
+```math
 P_{\mathrm{electrical}}
 =
 \eta_{\mathrm{overall}}
 \Delta P_{\mathrm{turbine}}\dot{V}
-$$
-
+```
 Where:
 
 - \(P_{\mathrm{electrical}}\) = electrical power output (W).
@@ -287,13 +275,11 @@ The pressure differential and volumetric flow rate must be determined together a
 
 For commercial evaluation, the system's net electrical output must also subtract auxiliary energy consumption:
 
-$$
-\large
+```math
 P_{\mathrm{net}}
 =
 P_{\mathrm{electrical}}-P_{\mathrm{auxiliary}}
-$$
-
+```
 This is the more meaningful measure for determining whether the overall architecture offers a practical energy-conversion opportunity.
 
 ## 8. Low-Fidelity Versus High-Fidelity Simulation
@@ -362,19 +348,16 @@ A high-fidelity simulation of SolarAir™ requires the coupled conservation equa
 
 ### A. Conservation of Mass
 
-$$
-\large
+```math
 \frac{\partial \rho}{\partial t}
 +
 \nabla\cdot(\rho\mathbf{u})=0
-$$
-
+```
 This equation represents conservation of mass within the moving air column.
 
 ### B. Conservation of Momentum
 
-$$
-\large
+```math
 \begin{aligned}
 \frac{\partial(\rho\mathbf{u})}{\partial t}
 &+ \nabla\cdot(\rho\mathbf{u}\otimes\mathbf{u}) \\
@@ -382,16 +365,14 @@ $$
 + \nabla\cdot\boldsymbol{\tau}
 + \rho\mathbf{g}
 \end{aligned}
-$$
-
+```
 This equation represents conservation of momentum, accounting for pressure, viscous stresses, fluid motion, and gravitational forces.
 
 The gravitational term is particularly important because it provides the physical basis for buoyancy-driven flow when air density varies with temperature.
 
 ### C. Conservation of Energy
 
-$$
-\large
+```math
 \begin{aligned}
 \frac{\partial(\rho E)}{\partial t}
 &+ \nabla\cdot\left[\mathbf{u}(\rho E+p)\right] \\
@@ -401,8 +382,7 @@ $$
 &\quad + \rho\mathbf{g}\cdot\mathbf{u}
 + S_E
 \end{aligned}
-$$
-
+```
 This equation represents conservation of total energy, including the effects of fluid motion, pressure, viscous work, thermal conduction, radiative heat transfer, gravity, and other energy sources.
 
 ### Variable Definitions
