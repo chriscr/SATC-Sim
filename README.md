@@ -169,7 +169,7 @@ The following equations establish the basic physical relationships governing sol
 The available solar thermal power can initially be represented as:
 
 $$
-\displaystyle
+\large
 \dot{Q}_{\mathrm{solar}} = G A \eta_{\mathrm{opt}}
 $$
 
@@ -187,7 +187,7 @@ This relationship provides a starting point for evaluating collection surfaces, 
 Thermal radiation becomes increasingly important as surface temperatures rise. A simplified net radiative heat-transfer relationship is:
 
 $$
-\displaystyle
+\large
 \dot{Q}_{\mathrm{rad}}
 =
 \varepsilon_{\mathrm{eff}} \sigma A
@@ -213,7 +213,7 @@ The principal driving mechanism for the chimney airflow is the density differenc
 For a simplified uniform-density approximation:
 
 $$
-\displaystyle
+\large
 \Delta P_{\mathrm{buoyancy}}
 =
 gH(\rho_a-\rho_h)
@@ -229,7 +229,7 @@ Where:
 For a more realistic tower with changing temperature and density along its height:
 
 $$
-\displaystyle
+\large
 \Delta P_{\mathrm{buoyancy}}
 =
 g\int_0^H
@@ -245,7 +245,7 @@ It also provides a mathematical basis for investigating multiple-stage radiant h
 The rate at which thermal energy is transferred into the moving air can be represented by:
 
 $$
-\displaystyle
+\large
 \dot{Q}_{\mathrm{air}}
 =
 \dot{m}c_p
@@ -269,7 +269,7 @@ Ceramic absorbers, concentric heating surfaces, and thermal reservoirs must ulti
 A simplified expression for the electrical output available from a turbine-generator arrangement is:
 
 $$
-\displaystyle
+\large
 P_{\mathrm{electrical}}
 =
 \eta_{\mathrm{overall}}
@@ -288,7 +288,7 @@ The pressure differential and volumetric flow rate must be determined together a
 For commercial evaluation, the system's net electrical output must also subtract auxiliary energy consumption:
 
 $$
-\displaystyle
+\large
 P_{\mathrm{net}}
 =
 P_{\mathrm{electrical}}-P_{\mathrm{auxiliary}}
@@ -363,7 +363,7 @@ A high-fidelity simulation of SolarAir™ requires the coupled conservation equa
 ### A. Conservation of Mass
 
 $$
-\displaystyle
+\large
 \frac{\partial \rho}{\partial t}
 +
 \nabla\cdot(\rho\mathbf{u})=0
@@ -374,16 +374,14 @@ This equation represents conservation of mass within the moving air column.
 ### B. Conservation of Momentum
 
 $$
-\displaystyle
+\large
+\begin{aligned}
 \frac{\partial(\rho\mathbf{u})}{\partial t}
-+
-\nabla\cdot(\rho\mathbf{u}\otimes\mathbf{u})
-=
--\nabla p
-+
-\nabla\cdot\boldsymbol{\tau}
-+
-\rho\mathbf{g}
+&+ \nabla\cdot(\rho\mathbf{u}\otimes\mathbf{u}) \\
+&= -\nabla p
++ \nabla\cdot\boldsymbol{\tau}
++ \rho\mathbf{g}
+\end{aligned}
 $$
 
 This equation represents conservation of momentum, accounting for pressure, viscous stresses, fluid motion, and gravitational forces.
@@ -393,20 +391,16 @@ The gravitational term is particularly important because it provides the physica
 ### C. Conservation of Energy
 
 $$
-\displaystyle
+\large
+\begin{aligned}
 \frac{\partial(\rho E)}{\partial t}
-+
-\nabla\cdot\left[\mathbf{u}(\rho E+p)\right]
-=
-\nabla\cdot(\boldsymbol{\tau}\cdot\mathbf{u})
-+
-\nabla\cdot(k\nabla T)
--
-\nabla\cdot\mathbf{q}_{\mathrm{rad}}
-+
-\rho\mathbf{g}\cdot\mathbf{u}
-+
-S_E
+&+ \nabla\cdot\left[\mathbf{u}(\rho E+p)\right] \\
+&= \nabla\cdot(\boldsymbol{\tau}\cdot\mathbf{u}) \\
+&\quad + \nabla\cdot(k\nabla T) \\
+&\quad - \nabla\cdot\mathbf{q}_{\mathrm{rad}} \\
+&\quad + \rho\mathbf{g}\cdot\mathbf{u}
++ S_E
+\end{aligned}
 $$
 
 This equation represents conservation of total energy, including the effects of fluid motion, pressure, viscous work, thermal conduction, radiative heat transfer, gravity, and other energy sources.
