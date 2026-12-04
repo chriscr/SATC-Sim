@@ -232,10 +232,10 @@ The available solar thermal power can initially be represented as:
 ```
 Where:
 
-- \(G\) = incident solar irradiance (W/m²).
-- \(A\) = effective solar collection area (m²).
-- \(\eta_{\mathrm{opt}}\) = optical collection efficiency.
-- \(\dot{Q}_{\mathrm{solar}}\) = collected solar power (W).
+- $G$ = incident solar irradiance (W/m²).
+- $A$ = effective solar collection area (m²).
+- $\eta_{\mathrm{opt}}$ = optical collection efficiency.
+- $\dot{Q}_{\mathrm{solar}}$ = collected solar power (W).
 
 This relationship provides a starting point for evaluating collection surfaces, optical concentrators, glass filament arrangements, and reflective structures. Actual useful thermal input must also account for receiver absorption, thermal losses, and other collection-system inefficiencies.
 
@@ -251,11 +251,11 @@ Thermal radiation becomes increasingly important as surface temperatures rise. A
 ```
 Where:
 
-- \(\varepsilon_{\mathrm{eff}}\) = effective emissivity.
-- \(\sigma\) = Stefan–Boltzmann constant.
-- \(A\) = effective radiating surface area (m²).
-- \(T_s\) = heated surface temperature (K).
-- \(T_r\) = receiving surface temperature (K).
+- $\varepsilon_{\mathrm{eff}}$ = effective emissivity.
+- $\sigma$ = Stefan–Boltzmann constant.
+- $A$ = effective radiating surface area (m²).
+- $T_s$ = heated surface temperature (K).
+- $T_r$ = receiving surface temperature (K).
 
 All temperatures must be expressed in Kelvin.
 
@@ -274,10 +274,10 @@ gH(\rho_a-\rho_h)
 ```
 Where:
 
-- \(g\) = gravitational acceleration (m/s²).
-- \(H\) = chimney height (m).
-- \(\rho_a\) = ambient air density (kg/m³).
-- \(\rho_h\) = average heated-air density (kg/m³).
+- $g$ = gravitational acceleration (m/s²).
+- $H$ = chimney height (m).
+- $\rho_a$ = ambient air density (kg/m³).
+- $\rho_h$ = average heated-air density (kg/m³).
 
 For a more realistic tower with changing temperature and density along its height:
 
@@ -303,11 +303,11 @@ The rate at which thermal energy is transferred into the moving air can be repre
 ```
 Where:
 
-- \(\dot{Q}_{\mathrm{air}}\) = thermal power transferred into the air (W).
-- \(\dot{m}\) = air mass flow rate (kg/s).
-- \(c_p\) = specific heat capacity of air (J/kg·K).
-- \(T_{\mathrm{out}}\) = outlet air temperature (K).
-- \(T_{\mathrm{in}}\) = inlet air temperature (K).
+- $\dot{Q}_{\mathrm{air}}$ = thermal power transferred into the air (W).
+- $\dot{m}$ = air mass flow rate (kg/s).
+- $c_p$ = specific heat capacity of air (J/kg·K).
+- $T_{\mathrm{out}}$ = outlet air temperature (K).
+- $T_{\mathrm{in}}$ = inlet air temperature (K).
 
 This equation connects the thermal enhancement components directly to the moving airflow.
 
@@ -325,10 +325,10 @@ P_{\mathrm{electrical}}
 ```
 Where:
 
-- \(P_{\mathrm{electrical}}\) = electrical power output (W).
-- \(\eta_{\mathrm{overall}}\) = combined mechanical and electrical conversion efficiency.
-- \(\Delta P_{\mathrm{turbine}}\) = pressure differential extracted across the turbine (Pa).
-- \(\dot{V}\) = volumetric airflow rate (m³/s).
+- $P_{\mathrm{electrical}}$ = electrical power output (W).
+- $\eta_{\mathrm{overall}}$ = combined mechanical and electrical conversion efficiency.
+- $\Delta P_{\mathrm{turbine}}$ = pressure differential extracted across the turbine (Pa).
+- $\dot{V}$ = volumetric airflow rate (m³/s).
 
 The pressure differential and volumetric flow rate must be determined together as part of the system operating point. The turbine cannot extract the entire theoretical buoyancy pressure because the tower also experiences frictional, entrance, exit, and internal component losses.
 
@@ -446,17 +446,17 @@ This equation represents conservation of total energy, including the effects of 
 
 ### Variable Definitions
 
-- \(\rho\) = fluid density.
-- \(\mathbf{u}\) = fluid velocity vector.
-- \(t\) = time.
-- \(p\) = pressure.
-- \(\boldsymbol{\tau}\) = viscous stress tensor.
-- \(\mathbf{g}\) = gravitational acceleration vector.
-- \(E\) = total specific energy, including internal and kinetic energy.
-- \(k\) = thermal conductivity.
-- \(T\) = absolute temperature.
-- \(\mathbf{q}_{\mathrm{rad}}\) = radiative heat-flux vector.
-- \(S_E\) = additional volumetric energy source term.
+- $\rho$ = fluid density.
+- $\mathbf{u}$ = fluid velocity vector.
+- $t$ = time.
+- $p$ = pressure.
+- $\boldsymbol{\tau}$ = viscous stress tensor.
+- $\mathbf{g}$ = gravitational acceleration vector.
+- $E$ = total specific energy, including internal and kinetic energy.
+- $k$ = thermal conductivity.
+- $T$ = absolute temperature.
+- $\mathbf{q}_{\mathrm{rad}}$ = radiative heat-flux vector.
+- $S_E$ = additional volumetric energy source term.
 
 ### Engineering Significance
 
