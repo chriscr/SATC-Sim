@@ -157,6 +157,8 @@ In addition to its primary solar-thermal energy-conversion function, the propose
 
 The proposed platform extends the concept beyond the collection and transfer of solar thermal energy. It is intended to provide an integrated arrangement for atmospheric CO₂ separation, dehumidification, and additional airflow management, while maintaining the central Tower-Chimney as the primary buoyancy-driven airflow structure.
 
+Visit https://www.solarairpower.com/ – Home Page: Watch “SolarAir™ Cylinder Video” and “SolarAir™ Tower-Chimney Video”
+
 ### 6.1 Solar Heat Collection Platform
 
 Each SolarAir™ Tower-Chimney, with a scaled SolarAir™ Cylinder airflow supercharger at its base that contains large wind-blade turbines, is proposed to be center-justified atop the middle of a graded translucent cover. This cover establishes an expansive Solar Heat Collection Platform (SHCP).
@@ -221,7 +223,7 @@ SolarAir™ represents a concept worthy of further engineering investigation. It
 
 The following equations establish the basic physical relationships governing solar collection, radiant heat transfer, buoyancy, airflow heating, and electrical conversion. They are simplified engineering relationships intended to organize the research. They do not represent a completed performance model of the proposed tower.
 
-### 7.1 Solar Thermal Collection
+### 8.1 Solar Thermal Collection
 
 The available solar thermal power can initially be represented as:
 
@@ -237,7 +239,7 @@ Where:
 
 This relationship provides a starting point for evaluating collection surfaces, optical concentrators, glass filament arrangements, and reflective structures. Actual useful thermal input must also account for receiver absorption, thermal losses, and other collection-system inefficiencies.
 
-### 7.2 Radiant Heat Transfer
+### 8.2 Radiant Heat Transfer
 
 Thermal radiation becomes increasingly important as surface temperatures rise. A simplified net radiative heat-transfer relationship is:
 
@@ -259,7 +261,7 @@ All temperatures must be expressed in Kelvin.
 
 This relationship illustrates why high-temperature ceramic and refractory surfaces may be useful in the proposed architecture. However, actual radiant exchange between multiple surfaces requires consideration of emissivity, surface geometry, view factors, and potentially participating gases. Radiation absorbed by a solid must subsequently be transferred to the moving air if it is to increase the air-column temperature.
 
-### 7.3 Buoyancy-Driven Pressure Differential
+### 8.3 Buoyancy-Driven Pressure Differential
 
 The principal driving mechanism for the chimney airflow is the density difference between the internal heated air and the surrounding ambient air.
 
@@ -289,7 +291,7 @@ This is a central relationship for SolarAir™. It establishes that the temperat
 
 It also provides a mathematical basis for investigating multiple-stage radiant heating zones.
 
-### 7.4 Thermal Energy Transferred Into the Airflow
+### 8.4 Thermal Energy Transferred Into the Airflow
 
 The rate at which thermal energy is transferred into the moving air can be represented by:
 
@@ -311,7 +313,7 @@ This equation connects the thermal enhancement components directly to the moving
 
 Ceramic absorbers, concentric heating surfaces, and thermal reservoirs must ultimately demonstrate an improvement in useful heat transfer into the air. Their benefits must be assessed alongside their effects on pressure losses and mass flow rate.
 
-### 7.5 Mechanical and Electrical Energy Conversion
+### 8.5 Mechanical and Electrical Energy Conversion
 
 A simplified expression for the electrical output available from a turbine-generator arrangement is:
 
