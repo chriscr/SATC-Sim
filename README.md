@@ -12,6 +12,42 @@
 
 ---
 
+## Table of Contents
+
+- [PART I — THE INVESTMENT AND TECHNOLOGY CONCEPT](#part-i--the-investment-and-technology-concept)
+  - [1. Executive Overview](#1-executive-overview)
+  - [2. The SolarAir™ Tower-Chimney Concept](#2-the-solarair-tower-chimney-concept)
+    - [Figure 1 — Conceptual SolarAir™ Tower-Chimney Architecture](#figure-1--conceptual-solarair-tower-chimney-architecture)
+    - [Figure 3 — Conceptual SolarAir™ Cylinder Configuration](#figure-3--conceptual-solarair-cylinder-configuration)
+  - [3. Radiation-Enhanced Thermal Collection and Transfer](#3-radiation-enhanced-thermal-collection-and-transfer)
+  - [4. Concentric Cylinders, Heated Materials, and Thermal Enhancement](#4-concentric-cylinders-heated-materials-and-thermal-enhancement)
+  - [5. Multiple-Stage Radiant Heating Zones](#5-multiple-stage-radiant-heating-zones)
+    - [Figure 2 — Conceptual Multiple-Stage Thermal Enhancement](#figure-2--conceptual-multiple-stage-thermal-enhancement)
+  - [6. Expanded Tower-Chimney Platform and Atmospheric Processing](#6-expanded-tower-chimney-platform-and-atmospheric-processing)
+    - [6.1 Solar Heat Collection Platform](#61-solar-heat-collection-platform)
+      - [Figure 4 — Conceptual SolarAir™ Tower-Chimney and Solar Heat Collection Platform](#figure-4--conceptual-solarair-tower-chimney-and-solar-heat-collection-platform)
+    - [6.2 Direct Air Capture and CO₂ Separation](#62-direct-air-capture-and-co₂-separation)
+    - [6.3 Atmospheric Dehumidification](#63-atmospheric-dehumidification)
+  - [7. The Electrical Energy Opportunity](#7-the-electrical-energy-opportunity)
+
+- [PART II — TECHNICAL FOUNDATION AND ENGINEERING DEVELOPMENT](#part-ii--technical-foundation-and-engineering-development)
+  - [8. Fundamental Energy and Heat-Transfer Relationships](#8-fundamental-energy-and-heat-transfer-relationships)
+    - [8.1 Solar Thermal Collection](#81-solar-thermal-collection)
+    - [8.2 Radiant Heat Transfer](#82-radiant-heat-transfer)
+    - [8.3 Buoyancy-Driven Pressure Differential](#83-buoyancy-driven-pressure-differential)
+    - [8.4 Thermal Energy Transferred Into the Airflow](#84-thermal-energy-transferred-into-the-airflow)
+    - [8.5 Mechanical and Electrical Energy Conversion](#85-mechanical-and-electrical-energy-conversion)
+  - [9. Low-Fidelity Versus High-Fidelity Simulation](#9-low-fidelity-versus-high-fidelity-simulation)
+  - [10. Proposed Engineering Development Path](#10-proposed-engineering-development-path)
+  - [11. Conclusion — An Engineering Opportunity Worth Investigating](#11-conclusion--an-engineering-opportunity-worth-investigating)
+
+- [TECHNICAL SIDEBAR — GOVERNING NAVIER–STOKES EQUATIONS](#technical-sidebar--governing-navierstokes-equations)
+  - [A. Conservation of Mass](#a-conservation-of-mass)
+  - [B. Conservation of Momentum](#b-conservation-of-momentum)
+  - [C. Conservation of Energy](#c-conservation-of-energy)
+  - [Variable Definitions](#variable-definitions)
+  - [Engineering Significance](#engineering-significance)
+  
 # PART I — THE INVESTMENT AND TECHNOLOGY CONCEPT
 
 ## 1. Executive Overview
