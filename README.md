@@ -197,8 +197,6 @@ The proposed platform extends the concept beyond the collection and transfer of 
 
 Visit https://www.solarairpower.com/ – Home Page: Watch “SolarAir™ Cylinder Video” and “SolarAir™ Tower-Chimney Video”
 
-<p>Visit <a href="https://www.solarairpower.com/" target="_blank" rel="noopener noreferrer">SolarAir™ – Home Page</a> to watch the “SolarAir™ Cylinder Video” and “SolarAir™ Tower-Chimney Video”.</p>
-
 ### 6.1 Solar Heat Collection Platform
 
 Each SolarAir™ Tower-Chimney, with a scaled SolarAir™ Cylinder airflow supercharger at its base that contains large wind-blade turbines, is proposed to be center-justified atop the middle of a graded translucent cover. This cover establishes an expansive Solar Heat Collection Platform (SHCP).
