@@ -276,7 +276,6 @@ gH(\rho_a-\rho_h)
 Where:
 
 - $\Delta P_{\mathrm{buoyancy}}$ = Change in pressure attributable to the buoyancy effect (Pa).
-- $P_{\mathrm{buoyancy}}$ = buoyancy-driven pressure differential (Pa).
 - $g$ = gravitational acceleration (m/s²).
 - $H$ = chimney height (m).
 - $\rho_a$ = ambient air density (kg/m³).
