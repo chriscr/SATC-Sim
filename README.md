@@ -5,6 +5,8 @@
 **Prepared for:** Prospective Investors, Engineering Partners, and Technical Reviewers  
 **Technology:** SolarAir™ Cylinder and SolarAir™ Tower-Chimney  
 **Development Stage:** Preliminary Concept and Engineering Research
+**Prepared by:** Chris Romero (Chief Engineer) & Art Burtis (Founder & CEO)  
+
 
 <p align="center">
   <img src="assets/logos/SATC-logo.jpg" alt="SolarAir SATC-Sim logo" width="300">
@@ -194,6 +196,8 @@ In addition to its primary solar-thermal energy-conversion function, the propose
 The proposed platform extends the concept beyond the collection and transfer of solar thermal energy. It is intended to provide an integrated arrangement for atmospheric CO₂ separation, dehumidification, and additional airflow management, while maintaining the central Tower-Chimney as the primary buoyancy-driven airflow structure.
 
 Visit https://www.solarairpower.com/ – Home Page: Watch “SolarAir™ Cylinder Video” and “SolarAir™ Tower-Chimney Video”
+
+<p>Visit <a href="https://www.solarairpower.com/" target="_blank" rel="noopener noreferrer">SolarAir™ – Home Page</a> to watch the “SolarAir™ Cylinder Video” and “SolarAir™ Tower-Chimney Video”.</p>
 
 ### 6.1 Solar Heat Collection Platform
 
