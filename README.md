@@ -232,10 +232,10 @@ The available solar thermal power can initially be represented as:
 ```
 Where:
 
+- $\dot{Q}_{\mathrm{solar}}$ = collected solar power (W).
 - $G$ = incident solar irradiance (W/m²).
 - $A$ = effective solar collection area (m²).
 - $\eta_{\mathrm{opt}}$ = optical collection efficiency.
-- $\dot{Q}_{\mathrm{solar}}$ = collected solar power (W).
 
 This relationship provides a starting point for evaluating collection surfaces, optical concentrators, glass filament arrangements, and reflective structures. Actual useful thermal input must also account for receiver absorption, thermal losses, and other collection-system inefficiencies.
 
@@ -251,6 +251,7 @@ Thermal radiation becomes increasingly important as surface temperatures rise. A
 ```
 Where:
 
+- $\dot{Q}_{\mathrm{rad}}$ = net radiant heat-transfer rate (W).
 - $\varepsilon_{\mathrm{eff}}$ = effective emissivity.
 - $\sigma$ = Stefan–Boltzmann constant.
 - $A$ = effective radiating surface area (m²).
@@ -274,6 +275,8 @@ gH(\rho_a-\rho_h)
 ```
 Where:
 
+- $\Delta P_{\mathrm{buoyancy}}$ = Change in pressure attributable to the buoyancy effect (Pa).
+- $P_{\mathrm{buoyancy}}$ = buoyancy-driven pressure differential (Pa).
 - $g$ = gravitational acceleration (m/s²).
 - $H$ = chimney height (m).
 - $\rho_a$ = ambient air density (kg/m³).
