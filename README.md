@@ -6,7 +6,7 @@
 
 **Prepared for:** Prospective Investors, Engineering Partners, and Technical Reviewers  
 **Technology:** SolarAirPower™ Cylinder and SolarAirPower™ Tower-Chimney  
-**Development Stage:** Preliminary Concept and Engineering Research
+**Development Stage:** Preliminary Concept and Engineering Research  
 **Prepared by:** Chris Romero (Chief Engineer) & Art Burtis (Founder & CEO)
 
 <p align="center">
