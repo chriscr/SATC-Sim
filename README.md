@@ -65,6 +65,7 @@ The underlying physical principles—solar thermal collection, thermal radiation
 In addition to its solar-thermal energy-conversion function, the broader SolarAirPower™ architecture is proposed to incorporate atmospheric processing capabilities. These include direct air capture (DAC) for separating atmospheric carbon dioxide, atmospheric dehumidification for water-vapor separation, and an integrated Solar Heat Collection Platform (SHCP) surrounding the Tower-Chimney. The proposed platform combines the central airflow structure with atmospheric processing equipment and additional wind-blade turbines. The stated design objectives include more than two (2) net tons of CO₂ per day for each SolarAirPower™ Cylinder, more than seventy (70) net tons of CO₂ per day for each SolarAirPower™ Tower-Chimney, and atmospheric vapor separation of one thousand (1,000) gallons or more per day through the Tower-Chimney platform.
 
 </div>
+
 ## 2. The SolarAirPower™ Tower-Chimney Concept
 
 The fundamental operating principle is relatively straightforward: solar energy is collected and converted into heat, that heat is transferred into the tower structure and its internal thermal components, and the resulting temperature increase reduces the density of the air within the chimney. As the heated air rises, cooler ambient air enters the lower portion of the structure, establishing a continuous buoyancy-driven airflow.
