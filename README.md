@@ -1,12 +1,13 @@
-# SolarAir™
-## Solar Thermal Buoyancy Energy Conversion
-### A Concept-Development White Paper on Radiation-Enhanced Airflow and Electrical Power Generation
+# Solar Air Tech LLC SolarAirPower™ System
+
+## Solar Thermal Buoyancy: Electric Energy Conversion | CO2 DAC | Atmospheric Dehumidification
+
+### A Concept-Development White Paper on Radiation-Enhanced Airflow for Electric Power Generation, Carbon Drawdown and Air-Vapor Reduction
 
 **Prepared for:** Prospective Investors, Engineering Partners, and Technical Reviewers  
-**Technology:** SolarAir™ Cylinder and SolarAir™ Tower-Chimney  
+**Technology:** SolarAirPower™ Cylinder and SolarAirPower™ Tower-Chimney  
 **Development Stage:** Preliminary Concept and Engineering Research
-**Prepared by:** Chris Romero (Chief Engineer) & Art Burtis (Founder & CEO)  
-
+**Prepared by:** Chris Romero (Chief Engineer) & Art Burtis (Founder & CEO)
 
 <p align="center">
   <img src="assets/logos/SATC-logo.jpg" alt="SolarAir SATC-Sim logo" width="300">
@@ -18,16 +19,16 @@
 
 - [PART I — THE INVESTMENT AND TECHNOLOGY CONCEPT](#part-i--the-investment-and-technology-concept)
   - [1. Executive Overview](#1-executive-overview)
-  - [2. The SolarAir™ Tower-Chimney Concept](#2-the-solarair-tower-chimney-concept)
-    - [Figure 1 — Conceptual SolarAir™ Tower-Chimney Architecture](#figure-1--conceptual-solarair-tower-chimney-architecture)
-    - [Figure 3 — Conceptual SolarAir™ Cylinder Configuration](#figure-3--conceptual-solarair-cylinder-configuration)
+  - [2. The SolarAirPower™ Tower-Chimney Concept](#2-the-solarair-tower-chimney-concept)
+    - [Figure 1 — Conceptual SolarAirPower™ Tower-Chimney Architecture](#figure-1--conceptual-solarair-tower-chimney-architecture)
+    - [Figure 3 — Conceptual SolarAirPower™ Cylinder Configuration](#figure-3--conceptual-solarair-cylinder-configuration)
   - [3. Radiation-Enhanced Thermal Collection and Transfer](#3-radiation-enhanced-thermal-collection-and-transfer)
   - [4. Concentric Cylinders, Heated Materials, and Thermal Enhancement](#4-concentric-cylinders-heated-materials-and-thermal-enhancement)
   - [5. Multiple-Stage Radiant Heating Zones](#5-multiple-stage-radiant-heating-zones)
     - [Figure 2 — Conceptual Multiple-Stage Thermal Enhancement](#figure-2--conceptual-multiple-stage-thermal-enhancement)
   - [6. Expanded Tower-Chimney Platform and Atmospheric Processing](#6-expanded-tower-chimney-platform-and-atmospheric-processing)
     - [6.1 Solar Heat Collection Platform](#61-solar-heat-collection-platform)
-      - [Figure 4 — Conceptual SolarAir™ Tower-Chimney and Solar Heat Collection Platform](#figure-4--conceptual-solarair-tower-chimney-and-solar-heat-collection-platform)
+      - [Figure 4 — Conceptual SolarAirPower™ Tower-Chimney and Solar Heat Collection Platform](#figure-4--conceptual-solarair-tower-chimney-and-solar-heat-collection-platform)
     - [6.2 Direct Air Capture and CO₂ Separation](#62-direct-air-capture-and-co₂-separation)
     - [6.3 Atmospheric Dehumidification](#63-atmospheric-dehumidification)
   - [7. The Electrical Energy Opportunity](#7-the-electrical-energy-opportunity)
@@ -49,28 +50,30 @@
   - [C. Conservation of Energy](#c-conservation-of-energy)
   - [Variable Definitions](#variable-definitions)
   - [Engineering Significance](#engineering-significance)
-  
+
 # PART I — THE INVESTMENT AND TECHNOLOGY CONCEPT
 
 ## 1. Executive Overview
 
-SolarAir™ is a proposed solar-thermal energy conversion system designed to use collected solar energy to heat a large vertical cylinder or tower-chimney, creating a temperature and density difference between the heated internal air and the surrounding atmosphere. This density difference produces a buoyancy-driven pressure differential that can generate continuous upward airflow. The resulting airflow can potentially be directed through mechanical turbines and electrical generators to produce usable electrical energy.
+<div align="justify">
+SolarAirPower™ is a proposed solar-thermal energy conversion system designed to use collected solar energy to heat a large vertical cylinder or tower-chimney, creating a temperature and density difference between the heated internal air and the surrounding atmosphere. This density difference produces a buoyancy-driven pressure differential that can generate continuous upward airflow. The resulting airflow can potentially be directed through mechanical turbines and electrical generators to produce usable electrical energy.
 
 The proposed architecture extends beyond conventional solar chimney designs by investigating ways to improve thermal collection, distribution, storage, and transfer into the moving air column. These enhancements include strategically positioned ceramic absorbers, optical collection elements incorporating glass filaments, concentric radiant heating structures, heated thermal reservoirs, and multiple-stage radiant heating zones. The objective is to investigate whether these technologies can increase the effectiveness of the heating process, sustain useful air temperatures throughout the chimney, and improve the potential for mechanical and electrical energy conversion.
 
-The underlying physical principles—solar thermal collection, thermal radiation, heat transfer, natural convection, and buoyancy-driven fluid motion—are established engineering phenomena. What remains to be demonstrated is how effectively these principles can be integrated within the proposed SolarAir™ architecture and whether the resulting system can achieve commercially meaningful net electrical production. The concept therefore represents an opportunity for structured engineering development, computational investigation, and eventual prototype validation.
+The underlying physical principles—solar thermal collection, thermal radiation, heat transfer, natural convection, and buoyancy-driven fluid motion—are established engineering phenomena. What remains to be demonstrated is how effectively these principles can be integrated within the proposed SolarAirPower™ architecture and whether the resulting system can achieve commercially meaningful net electrical production. The concept therefore represents an opportunity for structured engineering development, computational investigation, and eventual prototype validation.
 
-In addition to its solar-thermal energy-conversion function, the broader SolarAir™ architecture is proposed to incorporate atmospheric processing capabilities. These include direct air capture (DAC) for separating atmospheric carbon dioxide, atmospheric dehumidification for water-vapor separation, and an integrated Solar Heat Collection Platform (SHCP) surrounding the Tower-Chimney. The proposed platform combines the central airflow structure with atmospheric processing equipment and additional wind-blade turbines. The stated design objectives include more than two (2) net tons of CO₂ per day for each SolarAir™ Cylinder, more than seventy (70) net tons of CO₂ per day for each SolarAir™ Tower-Chimney, and atmospheric vapor separation of one thousand (1,000) gallons or more per day through the Tower-Chimney platform.
+In addition to its solar-thermal energy-conversion function, the broader SolarAirPower™ architecture is proposed to incorporate atmospheric processing capabilities. These include direct air capture (DAC) for separating atmospheric carbon dioxide, atmospheric dehumidification for water-vapor separation, and an integrated Solar Heat Collection Platform (SHCP) surrounding the Tower-Chimney. The proposed platform combines the central airflow structure with atmospheric processing equipment and additional wind-blade turbines. The stated design objectives include more than two (2) net tons of CO₂ per day for each SolarAirPower™ Cylinder, more than seventy (70) net tons of CO₂ per day for each SolarAirPower™ Tower-Chimney, and atmospheric vapor separation of one thousand (1,000) gallons or more per day through the Tower-Chimney platform.
 
-## 2. The SolarAir™ Tower-Chimney Concept
+</div>
+## 2. The SolarAirPower™ Tower-Chimney Concept
 
 The fundamental operating principle is relatively straightforward: solar energy is collected and converted into heat, that heat is transferred into the tower structure and its internal thermal components, and the resulting temperature increase reduces the density of the air within the chimney. As the heated air rises, cooler ambient air enters the lower portion of the structure, establishing a continuous buoyancy-driven airflow.
 
-The proposed development dimensions encompass approximately 30–100 feet in tower height and 10–20 feet in cylinder diameter, with potential thermal operating temperatures approaching 1,000°F in selected heating components or zones. These are preliminary design parameters, not validated operating specifications.
+The proposed development dimensions encompass approximately 30–100 feet in tower height and 10–20 feet in cylinder diameter, with potential thermal operating temperatures at or exceeding 1,000°F in selected heating components or zones. These are preliminary design parameters, not validated operating specifications.
 
 The tower would incorporate a solar collection and thermal distribution system, an insulated or thermally managed cylinder structure, internal radiant heating components, and an airflow passage designed to minimize unnecessary resistance. A turbine-generator arrangement would be evaluated as a means of extracting useful mechanical energy from the rising airflow.
 
-### Figure 1 — Conceptual SolarAir™ Tower-Chimney Architecture
+### Figure 1 — Conceptual SolarAirPower™ Tower-Chimney Architecture
 
 ```text
              ☀ SOLAR ENERGY
@@ -110,13 +113,13 @@ The tower would incorporate a solar collection and thermal distribution system, 
              ELECTRICAL OUTPUT
 ```
 
-*Conceptual illustration only. The actual turbine position, airflow passages, and thermal-zone arrangement remain subjects for engineering optimization.*
+_Conceptual illustration only. The actual turbine position, airflow passages, and thermal-zone arrangement remain subjects for engineering optimization._
 
-### Figure 3 — Conceptual SolarAir™ Cylinder Configuration
+### Figure 3 — Conceptual SolarAirPower™ Cylinder Configuration
 
-![SolarAir™ Cylinder configuration](assets/images/SolarAir-Cylinder.webp)
+![SolarAirPower™ Cylinder configuration](assets/images/SolarAir-Cylinder.webp)
 
-*Conceptual illustration of the SolarAir™ Cylinder and its surrounding collection elements.*
+_Conceptual illustration of the SolarAirPower™ Cylinder and its surrounding collection elements._
 
 The principal objective is to establish a favorable relationship between available solar thermal energy, air-column temperature, buoyancy pressure, airflow rate, and turbine power extraction. The tower must be evaluated as an integrated energy-conversion system rather than simply as a heated enclosure.
 
@@ -124,7 +127,7 @@ The principal objective is to establish a favorable relationship between availab
 
 A significant area of proposed innovation is the use of radiant energy to improve the effectiveness of heat transfer throughout the chimney.
 
-Rather than depending exclusively on the heated cylinder walls to warm the moving air, SolarAir™ will investigate strategically positioned internal materials and structures that absorb radiant energy, store thermal energy, and subsequently transfer heat into the airflow.
+Rather than depending exclusively on the heated cylinder walls to warm the moving air, SolarAirPower™ will investigate strategically positioned internal materials and structures that absorb radiant energy, store thermal energy, and subsequently transfer heat into the airflow.
 
 High-temperature ceramic materials are particularly interesting candidates. Silicon carbide, alumina-based ceramics, and other refractory materials offer potential advantages in thermal stability, heat absorption, and high-temperature operation. Porous ceramic structures, honeycomb configurations, and ceramic vanes could provide substantial surface area for transferring heat to the moving air. Their placement and geometry would need to be optimized to avoid excessive airflow resistance.
 
@@ -182,24 +185,23 @@ Instead of relying on a single heating zone near the base of the chimney, the to
           Ambient Air
 ```
 
-*Conceptual illustration only.*
+_Conceptual illustration only._
 
 The purpose of this arrangement is to investigate whether thermal energy can be introduced at multiple elevations, potentially sustaining a more favorable average air-column temperature and density difference throughout the chimney.
 
 The number, spacing, geometry, and thermal characteristics of these stages will be determined through engineering analysis. Additional stages are not automatically beneficial; their effectiveness depends on the available energy, heat-transfer characteristics, and pressure losses they introduce.
 
-
 ## 6. Expanded Tower-Chimney Platform and Atmospheric Processing
 
-In addition to its primary solar-thermal energy-conversion function, the proposed SolarAir™ Tower-Chimney architecture incorporates an expanded Solar Heat Collection Platform (SHCP) designed to integrate atmospheric processing systems with the central airflow structure.
+In addition to its primary solar-thermal energy-conversion function, the proposed SolarAirPower™ Tower-Chimney architecture incorporates an expanded Solar Heat Collection Platform (SHCP) designed to integrate atmospheric processing systems with the central airflow structure.
 
 The proposed platform extends the concept beyond the collection and transfer of solar thermal energy. It is intended to provide an integrated arrangement for atmospheric CO₂ separation, dehumidification, and additional airflow management, while maintaining the central Tower-Chimney as the primary buoyancy-driven airflow structure.
 
-Visit https://www.solarairpower.com/ – Home Page: Watch “SolarAir™ Cylinder Video” and “SolarAir™ Tower-Chimney Video”
+Visit https://www.solarairpower.com/ – Home Page: Watch “SolarAirPower™ Cylinder Video” and “SolarAirPower™ Tower-Chimney Video”
 
 ### 6.1 Solar Heat Collection Platform
 
-Each SolarAir™ Tower-Chimney, with a scaled SolarAir™ Cylinder airflow supercharger at its base that contains large wind-blade turbines, is proposed to be center-justified atop the middle of a graded translucent cover. This cover establishes an expansive Solar Heat Collection Platform (SHCP).
+Each SolarAirPower™ Tower-Chimney, with a scaled SolarAirPower™ Cylinder airflow supercharger at its base that contains large wind-blade turbines, is proposed to be center-justified atop the middle of a graded translucent cover. This cover establishes an expansive Solar Heat Collection Platform (SHCP).
 
 Each SHCP is proposed to incorporate atmospheric separation CO₂ direct air capture (DAC) filters intricately and integrally surrounding its circumference airflow-vacuum edge, as well as in areas close to that edge. Underneath the platform cover, the proposed configuration includes dehumidification units and wind-blade turbines.
 
@@ -207,26 +209,26 @@ In addition to and in proximity with, but outside of, the platform's edge, numer
 
 The overall SHCP arrangement is intended to combine solar heat collection, centralized tower airflow, atmospheric processing, and distributed wind-energy extraction within a single integrated platform.
 
-### Figure 4 — Conceptual SolarAir™ Tower-Chimney and Solar Heat Collection Platform
+### Figure 4 — Conceptual SolarAirPower™ Tower-Chimney and Solar Heat Collection Platform
 
-![SolarAir™ Tower-Chimney and Solar Heat Collection Platform](assets/images/SolarAir-Tower-Chimney.webp)
+![SolarAirPower™ Tower-Chimney and Solar Heat Collection Platform](assets/images/SolarAir-Tower-Chimney.webp)
 
-*Conceptual illustration of the proposed Tower-Chimney and surrounding platform configuration.*
+_Conceptual illustration of the proposed Tower-Chimney and surrounding platform configuration._
 
 ### 6.2 Direct Air Capture and CO₂ Separation
 
-The proposed SolarAir™ Cylinder and SolarAir™ Tower-Chimney configurations are designed to enable direct air capture (DAC), separating atmospheric carbon dioxide from incoming airflow.
+The proposed SolarAirPower™ Cylinder and SolarAirPower™ Tower-Chimney configurations are designed to enable direct air capture (DAC), separating atmospheric carbon dioxide from incoming airflow.
 
 The stated design objectives are:
 
-- **SolarAir™ Cylinder:** Each cylinder is designed to enable the separation of over two (2) net tons of CO₂ per day from incoming airflow. At larger deployment scales, the proposed system anticipates up to hundreds of tons per day CO₂e (carbon dioxide equivalent) for participation in the carbon-credit sales market.
-- **SolarAir™ Tower-Chimney:** Each Tower-Chimney is designed to enable the separation of over seventy (70) net tons of CO₂ per day from incoming airflow. At larger deployment scales, the proposed system anticipates up to thousands of tons per day CO₂e (carbon dioxide equivalent) for participation in the carbon-credit sales market.
+- **SolarAirPower™ Cylinder:** Each cylinder is designed to enable the separation of over two (2) net tons of CO₂ per day from incoming airflow. At larger deployment scales, the proposed system anticipates up to hundreds of tons per day CO₂e (carbon dioxide equivalent) for participation in the carbon-credit sales market.
+- **SolarAirPower™ Tower-Chimney:** Each Tower-Chimney is designed to enable the separation of over seventy (70) net tons of CO₂ per day from incoming airflow. At larger deployment scales, the proposed system anticipates up to thousands of tons per day CO₂e (carbon dioxide equivalent) for participation in the carbon-credit sales market.
 
-These proposed capabilities introduce atmospheric carbon removal as an additional function of the SolarAir™ architecture, alongside its solar-thermal energy-conversion objectives.
+These proposed capabilities introduce atmospheric carbon removal as an additional function of the SolarAirPower™ architecture, alongside its solar-thermal energy-conversion objectives.
 
 ### 6.3 Atmospheric Dehumidification
 
-Each SolarAir™ Tower-Chimney is designed to self-energize one or more ambient-air dehumidification procedures located inside its Solar Heat Collection Platform (SHCP). Atmospheric vapor separation is planned to reach one thousand (1,000) gallons or more per day from incoming ambient airflow.
+Each SolarAirPower™ Tower-Chimney is designed to self-energize one or more ambient-air dehumidification procedures located inside its Solar Heat Collection Platform (SHCP). Atmospheric vapor separation is planned to reach one thousand (1,000) gallons or more per day from incoming ambient airflow.
 
 The proposed dehumidification approaches include:
 
@@ -237,11 +239,11 @@ The proposed dehumidification approaches include:
 
 One or more of these approaches may be incorporated into the SHCP, depending on the selected platform configuration and operating requirements.
 
-The intended objective is to integrate atmospheric water-vapor separation into the broader SolarAir™ Tower-Chimney system, creating an additional potential output alongside electrical energy generation and atmospheric CO₂ separation.
+The intended objective is to integrate atmospheric water-vapor separation into the broader SolarAirPower™ Tower-Chimney system, creating an additional potential output alongside electrical energy generation and atmospheric CO₂ separation.
 
 ## 7. The Electrical Energy Opportunity
 
-The intended result of the SolarAir™ architecture is to convert collected solar thermal energy into buoyancy-driven airflow, mechanical energy, and ultimately electrical power.
+The intended result of the SolarAirPower™ architecture is to convert collected solar thermal energy into buoyancy-driven airflow, mechanical energy, and ultimately electrical power.
 
 The potential advantage of this approach is its use of a large thermal collection and air-heating structure to establish a naturally driven airflow rather than relying exclusively on conventional photovoltaic conversion.
 
@@ -249,13 +251,13 @@ However, the system must be evaluated on its complete energy balance. Airflow mu
 
 The appropriate performance objective is therefore **net usable electrical energy**, not simply maximum temperature or maximum airflow.
 
-SolarAir™ represents a concept worthy of further engineering investigation. Its commercial potential will depend on demonstrating that the proposed thermal enhancements produce a favorable, repeatable, and economically meaningful electrical output.
+SolarAirPower™ represents a concept worthy of further engineering investigation. Its commercial potential will depend on demonstrating that the proposed thermal enhancements produce a favorable, repeatable, and economically meaningful electrical output.
 
 ---
 
 # PART II — TECHNICAL FOUNDATION AND ENGINEERING DEVELOPMENT
 
-*The following section provides a more technical examination of the physical principles, proposed mathematical relationships, and computational research necessary to evaluate the SolarAir™ concept. It is intended for technically interested investors, engineering partners, and researchers.*
+_The following section provides a more technical examination of the physical principles, proposed mathematical relationships, and computational research necessary to evaluate the SolarAirPower™ concept. It is intended for technically interested investors, engineering partners, and researchers._
 
 ## 8. Fundamental Energy and Heat-Transfer Relationships
 
@@ -268,6 +270,7 @@ The available solar thermal power can initially be represented as:
 ```math
 \dot{Q}_{\mathrm{solar}} = G A \eta_{\mathrm{opt}}
 ```
+
 Where:
 
 - $\dot{Q}_{\mathrm{solar}}$ = collected solar power (W).
@@ -287,6 +290,7 @@ Thermal radiation becomes increasingly important as surface temperatures rise. A
 \varepsilon_{\mathrm{eff}} \sigma A
 \left(T_s^4-T_r^4\right)
 ```
+
 Where:
 
 - $\dot{Q}_{\mathrm{rad}}$ = net radiant heat-transfer rate (W).
@@ -311,6 +315,7 @@ For a simplified uniform-density approximation:
 =
 gH(\rho_a-\rho_h)
 ```
+
 Where:
 
 - $\Delta P_{\mathrm{buoyancy}}$ = Change in pressure attributable to the buoyancy effect (Pa).
@@ -327,7 +332,8 @@ For a more realistic tower with changing temperature and density along its heigh
 g\int_0^H
 \left[\rho_a(z)-\rho_h(z)\right]\,dz
 ```
-This is a central relationship for SolarAir™. It establishes that the temperature and density distribution throughout the chimney, rather than the maximum temperature at a single location, determines the available buoyancy pressure.
+
+This is a central relationship for SolarAirPower™. It establishes that the temperature and density distribution throughout the chimney, rather than the maximum temperature at a single location, determines the available buoyancy pressure.
 
 It also provides a mathematical basis for investigating multiple-stage radiant heating zones.
 
@@ -341,6 +347,7 @@ The rate at which thermal energy is transferred into the moving air can be repre
 \dot{m}c_p
 \left(T_{\mathrm{out}}-T_{\mathrm{in}}\right)
 ```
+
 Where:
 
 - $\dot{Q}_{\mathrm{air}}$ = thermal power transferred into the air (W).
@@ -363,6 +370,7 @@ P_{\mathrm{electrical}}
 \eta_{\mathrm{overall}}
 \Delta P_{\mathrm{turbine}}\dot{V}
 ```
+
 Where:
 
 - $P_{\mathrm{electrical}}$ = electrical power output (W).
@@ -379,11 +387,12 @@ P_{\mathrm{net}}
 =
 P_{\mathrm{electrical}}-P_{\mathrm{auxiliary}}
 ```
+
 This is the more meaningful measure for determining whether the overall architecture offers a practical energy-conversion opportunity.
 
 ## 9. Low-Fidelity Versus High-Fidelity Simulation
 
-The preliminary SolarAir™ calculation tool provides an initial means of exploring buoyancy-driven airflow using simplified natural-convection relationships, with preliminary radiant heat-transfer effects incorporated into the calculations.
+The preliminary SolarAirPower™ calculation tool provides an initial means of exploring buoyancy-driven airflow using simplified natural-convection relationships, with preliminary radiant heat-transfer effects incorporated into the calculations.
 
 This is appropriately considered a **low-fidelity engineering model**.
 
@@ -427,9 +436,9 @@ Construct appropriately instrumented test configurations to measure actual therm
 
 The eventual objective is to establish a repeatable, experimentally supported design capable of demonstrating commercially relevant net electrical production.
 
-## 11. Conclusion — An Engineering Opportunity Worth Investigating
+## 11. Conclusion — An Engineering Opportunity Worth Investigating and Developing to help Save Earth’s Ecosphere™
 
-SolarAir™ combines established solar thermal and fluid-dynamic principles with proposed enhancements intended to improve how solar energy is collected, distributed, stored, and transferred into a buoyancy-driven airflow.
+SolarAirPower™ combines established solar thermal and fluid-dynamic principles with proposed enhancements intended to improve how solar energy is collected, distributed, stored, and transferred into a buoyancy-driven airflow.
 
 The use of ceramic thermal absorbers, optical collection structures, concentric radiant heating arrangements, heated thermal materials, and multiple-stage heating zones creates several distinct engineering avenues worth investigating. These approaches offer opportunities to examine whether the thermal performance of a conventional heated chimney can be improved through more deliberate control of radiant energy and heat transfer.
 
@@ -441,9 +450,9 @@ The fundamental science supports investigation of the concept. Its actual engine
 
 # TECHNICAL SIDEBAR — GOVERNING NAVIER–STOKES EQUATIONS
 
-*For engineering and computational fluid-dynamics review*
+_For engineering and computational fluid-dynamics review_
 
-A high-fidelity simulation of SolarAir™ requires the coupled conservation equations governing fluid motion and heat transfer. The following are representative compressible Navier–Stokes equations in conservative form. A low-Mach-number, variable-density formulation may be more computationally appropriate for portions of the eventual natural-convection model.
+A high-fidelity simulation of SolarAirPower™ requires the coupled conservation equations governing fluid motion and heat transfer. The following are representative compressible Navier–Stokes equations in conservative form. A low-Mach-number, variable-density formulation may be more computationally appropriate for portions of the eventual natural-convection model.
 
 ### A. Conservation of Mass
 
@@ -452,6 +461,7 @@ A high-fidelity simulation of SolarAir™ requires the coupled conservation equa
 +
 \nabla\cdot(\rho\mathbf{u})=0
 ```
+
 This equation represents conservation of mass within the moving air column.
 
 ### B. Conservation of Momentum
@@ -465,6 +475,7 @@ This equation represents conservation of mass within the moving air column.
 + \rho\mathbf{g}
 \end{aligned}
 ```
+
 This equation represents conservation of momentum, accounting for pressure, viscous stresses, fluid motion, and gravitational forces.
 
 The gravitational term is particularly important because it provides the physical basis for buoyancy-driven flow when air density varies with temperature.
@@ -482,6 +493,7 @@ The gravitational term is particularly important because it provides the physica
 + S_E
 \end{aligned}
 ```
+
 This equation represents conservation of total energy, including the effects of fluid motion, pressure, viscous work, thermal conduction, radiative heat transfer, gravity, and other energy sources.
 
 ### Variable Definitions
