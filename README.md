@@ -13,19 +13,21 @@
 <p align="center">
   <img src="assets/logos/SATC-logo.jpg" alt="SolarAir SATC-Sim logo" width="300">
 </p>
-<div align="left">
+<p style="margin: 0;">
   <strong>W. Arthur "Art” Burtis</strong><br>
   Solar Air Tech LLC | Founder, CEO, Seed Funder | SolarAirPower™ System: Originator/Designer/Builder<br>
   415 488 4044 | art@solarairpower.com | P.O. Box 1, Marin County, CA 94963
-  <br><br>
+ </p>
+ <p style="margin: 0;">
   <strong>Chris Romero</strong><br>
   Chief Engineer<br>
   408 540 9424 | chriscr@gmail.com
-  <br><br>
+</p>
+<p style="margin: 0;">
   https://www.solarairpower.com/ – Home Page: Two Succinct Videos | SolarAir™ Cylinder - Electric Energy Calculation Tool | CEO ES | SAT LLC PD | Engineer WP
-</div>
+</p>
 
------
+---
 
 ## Table of Contents
 
