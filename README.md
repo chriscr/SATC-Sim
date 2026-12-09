@@ -9,6 +9,7 @@
 **Development Stage:** Preliminary Concept and Engineering Research  
 **Prepared by:** Chris Romero (Chief Engineer) & Art Burtis (Founder & CEO)
 
+---
 <p align="center">
   <img src="assets/logos/SATC-logo.jpg" alt="SolarAir SATC-Sim logo" width="300">
 </p>
@@ -26,6 +27,7 @@
   https://www.solarairpower.com/ – Home Page: Two Succinct Videos | SolarAir™ Cylinder - Electric Energy Calculation Tool | CEO ES | SAT LLC PD | Engineer WP
 </p>
 
+---
 ## Table of Contents
 
 - [PART I — THE INVESTMENT AND TECHNOLOGY CONCEPT](#part-i--the-investment-and-technology-concept)
