@@ -10,11 +10,9 @@
 **Prepared by:** Chris Romero (Chief Engineer) & Art Burtis (Founder & CEO)
 
 ---
-
 <p align="center">
   <img src="assets/logos/SATC-logo.jpg" alt="SolarAir SATC-Sim logo" width="300">
 </p>
-
 <div align="left">
   <strong>W. Arthur "Art” Burtis</strong><br>
   Solar Air Tech LLC | Founder, CEO, Seed Funder | SolarAirPower™ System: Originator/Designer/Builder<br>
