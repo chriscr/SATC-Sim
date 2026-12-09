@@ -27,8 +27,6 @@
   https://www.solarairpower.com/ – Home Page: Two Succinct Videos | SolarAir™ Cylinder - Electric Energy Calculation Tool | CEO ES | SAT LLC PD | Engineer WP<br>
 </p>
 
----
-
 ## Table of Contents
 
 - [PART I — THE INVESTMENT AND TECHNOLOGY CONCEPT](#part-i--the-investment-and-technology-concept)
