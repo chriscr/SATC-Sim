@@ -20,7 +20,7 @@
  </p>
  <p style="margin: 0;">
   <strong>Chris Romero</strong><br>
-  Chief Engineer<br>
+  Solar Air Tech LLC | Chief Engineer<br>
   408 540 9424 | chriscr@gmail.com
 </p>
 <p style="margin: 0;">
