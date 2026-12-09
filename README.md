@@ -64,6 +64,7 @@
   - [Variable Definitions](#variable-definitions)
   - [Engineering Significance](#engineering-significance)
 
+---
 # PART I — THE INVESTMENT AND TECHNOLOGY CONCEPT
 
 ## 1. Executive Overview
