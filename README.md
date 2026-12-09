@@ -24,9 +24,8 @@
   408 540 9424 | chriscr@gmail.com
 </p>
 <p style="margin: 0;">
-  https://www.solarairpower.com/ – Home Page: Two Succinct Videos | SolarAir™ Cylinder - Electric Energy Calculation Tool | CEO ES | SAT LLC PD | Engineer WP
+  https://www.solarairpower.com/ – Home Page: Two Succinct Videos | SolarAir™ Cylinder - Electric Energy Calculation Tool | CEO ES | SAT LLC PD | Engineer WP<br>
 </p>
-<br>
 
 ## Table of Contents
 
